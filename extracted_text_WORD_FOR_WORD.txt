@@ -1,0 +1,1391 @@
+
+
+[[PAGE 1]]
+2022 
+41. The best initial medical treatment for newly diagnosed prostate cancer with painful spinal 
+metastases and new lower extremity weakness is: 
+    A. enzalutamide. 
+    B. abiraterone acetate. 
+    C. relugolix. 
+    D. leuprolide. 
+    E. degarelix. 
+ANSWER=E 
+LH-RH antagonists, like degarelix or abarelix, bind immediately and competitively to the LH-RH 
+receptors in the pituitary, significantly reducing LH and serum testosterone concentrations by 
+84% within 24 hours of administration. Hormonally naive patients with impending spinal cord 
+compression or severe bone pain may uniquely benefit from this class of agents (or surgical 
+orchiectomy). The direct antagonistic activity eliminates the testosterone flare which is 
+characteristic of LH-RH agonists such as leuprolide. Historically, while ketoconazole has been 
+used in this setting, the improved toxicity profile of degarelix makes this a better treatment 
+option. Likewise, surgical orchiectomy may be utilized in this setting. Enzalutamide is a third-
+generation androgen receptor antagonist but has never been evaluated in this clinical setting. 
+Abiraterone acetate is a CYP-17 inhibitor that lowers androgen synthesis. Relugolix is an oral 
+GnRH receptor antagonist. All three are oral agents and would likely have longer onset of 
+action compared to degarelix and this longer onset makes them inferior choices in this patient 
+with presumed spinal cord compression requiring more urgent treatment. 
+⸻ 
+64. A 64-year-old man with a PSA of 17.5 ng/mL has high volume Gleason 4+3=7 prostate 
+cancer and desires radical prostatectomy. Bone scan reveals increased uptake in the 12th 
+thoracic vertebra. A plain x-ray film is negative. The next step is: 
+    A. proceed with surgery. 
+    B. FDG-PET scan. 
+    C. MRI scan of spine. 
+    D. ADT for three months then follow-up bone scan. 
+    E. bone biopsy. 
+ANSWER=C 
+In patients with a high likelihood of metastatic disease, every eﬀort must be made to rule out 
+distant disease prior to local therapy. Bone scan can have a false positive finding due to a 
+history of bone fractures, trauma, surgery, degenerative disease, or arthritis. Conversely, plain 
+films can have a false negative test due to the limited sensitivity of plain radiography. In this 
+patient, CT or MRI scan would further clarify the cause of radionucleotide uptake and confirm 
+or reject the presence of metastatic disease before proceeding with therapy. Proceeding 
+directly to surgery or XRT in these patients would risk overtreatment of the primary in the 
+setting of metastasis. While other radioisotopes used for PET imaging have proved useful in 
+staging of prostate cancer (i.e., fluciclovine or PSMA-based imaging), FDG-PET is not useful in 
+prostate cancer. Bone biopsy would also not be necessary when other imaging modalities 
+could address this situation. ADT with follow-up bone scan may show regression of activity of 
+this area if there were metastasis at the site; however, this would delay therapy in a potential 
+false positive bone scan. 
+⸻ 
+
+
+
+[[PAGE 2]]
+96. A 75-year-old man with a seizure disorder has non-metastatic castration resistant prostate 
+cancer and a rapidly rising PSA while on leuprolide. The next step is: 
+    A. degarelix. 
+    apalutamide. 
+    C. bicalutamide. 
+    D. darolutamide. 
+    E. enzalutamide. 
+ANSWER=D 
+The treatment of non-metastatic castration-resistant prostate cancer (nmCRPC) changed 
+significantly following the PROSPER, SPARTAN and ARAMIS trials, all showing the addition of 
+a next generation androgen receptor antagonist improved metastasis-free survival (MFS) in 
+patients with nmCRPC and a PSA doubling time < 10 months (although the PSADT is not 
+included in the package insert indications). Specifically, the PROSPER trial randomized 1401 
+men with nmCRPC to placebo or enzalutamide 160 mg daily. Median MFS was 36.6 months in 
+those receiving enzalutamide vs. 14.7 months in those receiving placebo. Meanwhile, the 
+SPARTAN trial randomized 1207 men with nmCRPC to placebo or apalutamide 240 mg daily. 
+Median MFS was 40.4 months in those receiving apalutamide vs. 16.2 months in those 
+receiving placebo. Further, the ARAMIS trial randomized 1509 men with nmCRPC to placebo or 
+darolutamide 600 mg BID. Median MFS was 40.4 months in those receiving darolutamide vs. 
+18.4 months in those receiving placebo. Notably, darolutamide is structurally distinct from 
+other non-steroidal antiandrogens, resulting in less penetration of the blood-brain barrier. 
+Seizures were noted to be a potential risk in the dose escalation studies of enzalutamide, and 
+patients with a history of seizures were excluded from the PROSPER (enzalutamide) and 
+SPARTAN (apalutamide) trials. Preclinical studies of darolutamide did not demonstrate a pro-
+convulsive potential, thus such patients were included in the ARAMIS trial. No patient with a 
+history of seizures in the darolutamide group had a seizure during the trial. In addition, the 
+overall incidence of seizures in the trial was low (0.2%), with no diﬀerence in the incidence of 
+seizures with darolutamide compared to the placebo group. Thus, darolutamide is the best 
+choice for this patient with a history of seizures. There are no data supporting a benefit to 
+switching from an LH-RH agonist (leuprolide) to a GnRH receptor antagonist (degarelix). 
+Bicalutamide is a first-generation anti-androgen and has not been shown to provide a survival 
+advantage in randomized trials in this clinical setting. 
+⸻ 
+109. A 72-year-old man with a PSA of 12 ng/mL has Gleason 4+5=9 prostate adenocarcinoma 
+and a negative staging evaluation. He requests XRT. The next step is: 
+    A. conventional fractionation XRT with one year LH-RH agonist. 
+    B. conventional fractionation XRT with brachytherapy. 
+    C. moderate hypofractionation XRT with pelvic lymph node XRT. 
+    D. moderate hypofractionation XRT with two years LH-RH agonist. 
+    E. ultrahypofractionation XRT with three years LH-RH agonist. 
+ANSWER=D 
+The patient has clinically high-risk prostate cancer. For patients with high/very high-risk 
+prostate cancer, NCCN Guideline recommendations include XRT with 1.5 to 3 years of 
+androgen deprivation therapy (ADT). Although XRT with brachytherapy and 1.5 to 3 years of 
+ADT would also represent an option, XRT with brachytherapy would not be advised in such a 
+patient without one to three years of ADT. The concept of hypofractionation for prostate cancer 
+treatment is to deliver higher fraction sizes per treatment, which shortens treatment duration 
+and thereby confers favorable implications for patient convenience, cost, and resource 
+utilization. Specifically, conventional XRT fractionation involves a fraction size of 180 to 200 
+
+
+
+[[PAGE 3]]
+cGy, while moderate hypofractionation is defined as a fraction size between 240 cGy and 340 
+cGy and ultra hypofractionation is defined as a fraction size of 500 cGy. Multiple prospective 
+randomized trials have compared moderate hypofractionation to conventional fractionation and 
+have reported no statistically significant diﬀerence in cancer outcomes. These trials have 
+included patients across the spectrum of disease risk, with high-risk patients comprising nearly 
+20% of the studied populations to date, and no evidence of a significant interaction exists 
+between treatment eﬀect and risk group. Accordingly, per current ASTRO/ASCO/AUA 
+Guidelines, moderate hypofractionation should be oﬀered to men with high-risk prostate 
+cancer receiving external beam radiotherapy to the prostate as long as the intended treatment 
+does not include the pelvic lymph nodes, as the clinical target volume in the majority of studies 
+evaluating moderate hypofractionation did not include the pelvic lymph nodes. In contrast, 
+these current Guidelines do not recommend ultra-hypofractionation for men with high-risk 
+prostate cancer due to insuﬃcient comparative evidence. 
+⸻ 
+120. A 64-year-old man has a PSA of 5 ng/mL and a normal DRE. A 12-core biopsy is negative, 
+and his prostate volume is 95 grams. Six months later, his PSA is 6.2 ng/mL. Representative 
+images from a multiparametric MRI are showed show no focal lesions within the prostate (T2 
+and DWI). The next step is: 
+    A. PSA in three to six months. 
+    B. Decipher® genomic test. 
+    C. targeted biopsy of right peripheral zone. 
+    D. systematic plus targeted biopsy of right peripheral zone. 
+    E. systematic plus targeted biopsy of left peripheral zone. 
+ANSWER=A 
+The T2 and DWI MRI images show no focal lesions within the prostate. As the patient has a low 
+PSA density (0.06 ng/mL), a recent negative 12-core biopsy, and an MRI without a focal lesion, 
+he is at low risk of having a clinically significant prostate cancer. In particular, without a 
+suspicious area on MRI scan, neither targeted biopsies nor an additional 12-core biopsy would 
+be appropriate. The patient should have a repeat PSA in three to six months. The Decipher 
+genomic test is a tissue-based prognostic biomarker used following the diagnosis of prostate 
+cancer. 
+⸻ 
+122. When performing a nerve-sparing radical prostatectomy, the surgeon must not injure 
+nerves within the: 
+    A. endopelvic fascia. 
+    B. lateral prostatic fascia. 
+    C. levator ani fascia. 
+    D. Denonvilliers’ fascia. 
+    E. obturator fascia. 
+ANSWER=B 
+The cavernosal nerves, branches of the parasympathetic plexus, travel within the lateral 
+prostatic fascia, also known as the parietal pelvic fascia, and are located posterolateral to the 
+prostate. Nerve bundles are noted traveling along the prostate laterally and anteriorly as well. 
+The endopelvic fascia blends with the prostatic capsule and also connects with the levator ani 
+fascia, but neither carries the cavernosal nerves. Denonvilliers’ fascia lies between the 
+posterior wall of the prostate and rectum, and nerves do not course through this plane. The 
+
+
+
+[[PAGE 4]]
+obturator fascia is the fascia of the internal obturator muscle and is not associated with the 
+cavernosal nerves. 
+⸻ 
+123. A 67-year-old man with newly diagnosed Gleason 4+5=9 prostate cancer has a biopsy-
+confirmed humeral metastasis and six lesions on bone scan. He is asymptomatic and CT scan 
+of the chest, abdomen, and pelvis is negative. He is started on leuprolide and enzalutamide. 
+The next step is: 
+    A. 18F-fluciclovine PET scan. 
+    B. germline testing. 
+    C. prostate XRT. 
+    D. radium-223. 
+    E. cabazitaxel. 
+ANSWER=B 
+This patient has metastatic hormone-sensitive prostate cancer (MHSPC). Guidelines 
+recommend he be oﬀered genetic counseling and germline testing regardless of age and family 
+history, as approximately 12% of patients with metastatic prostate cancer have inherited DNA 
+repair mutations. Indeed, the finding of alterations in homologous recombination DNA repair 
+(i.e., BRCA, ATM), microsatellite instability, or deficient mismatch repair (MMR) may be utilized 
+to guide future therapy. For example, PARP inhibitors have been demonstrated to improve 
+survival in patients with metastatic castration-resistant prostate cancer (mCRPC) who have 
+mutations in DNA repair enzymes. Similarly, it has been suggested that platinum-based 
+chemotherapy may improve outcomes in these patients. Local treatment to the prostate with 
+XRT (in addition to androgen deprivation therapy) may be considered for select MHSPC 
+patients with low-volume metastatic disease, based on a subgroup analysis from the 
+STAMPEDE trial demonstrating a survival benefit. However, the patient here would be classified 
+as having high-volume metastatic disease, which is defined as greater than or equal to four 
+bone metastases with at least one metastasis outside of the spine/pelvis and/or the presence 
+of visceral metastases, and thus, local therapy to the prostate is not recommended (unless it is 
+a clinical trial), particularly in an asymptomatic patient. The role of novel PET scans (i.e., 
+fluciclovine or PSMA-based) for patients with advanced prostate cancer continues to evolve. 
+Fluciclovine’s FDA approval was for patients with suspected recurrence after treatment, and 
+such studies may be of utility for patients with a rising PSA after therapy and negative 
+conventional imaging. For patients with metastases documented on conventional imaging, the 
+value of such advanced imaging remains undetermined. The decision to obtain novel PET 
+scans in this setting should incorporate consideration of the likelihood that incremental 
+information derived from the scan would meaningfully influence subsequent management. For 
+this patient with high volume metastatic disease determined on conventional imaging, the 
+options for treatment are unlikely to be impacted by an 18F-fluciclovine PET scan, and thus the 
+study would not be necessary to obtain. Radium-223 is indicated for patients with mCRPC and 
+symptoms from bone metastases in the absence of visceral disease or lymphadenopathy > 3 
+cm, and thus should not be used here in the patient with hormone-sensitive, asymptomatic 
+disease. Likewise, cabazitaxel represents an option for mCRPC patients who have received 
+prior docetaxel chemotherapy but would not be indicated herein. 
+⸻ 
+125. A 62-year-old man with a PSA of 5.9 ng/mL and normal prostate MRI scan is diagnosed 
+with Gleason Score 3+3=6 adenocarcinoma and elects active surveillance. Two years later, his 
+PSA is 6.3 ng/mL. The next step is: 
+    A. ConfirmMDx®. 
+
+
+
+[[PAGE 5]]
+    B. Decipher®. 
+    C. multiparametric MRI scan. 
+    D. repeat prostate biopsy. 
+    E. PSA, DRE, and MRI scan in one year. 
+ANSWER=D 
+According to AUA Guidelines, localized prostate cancer patients electing management with 
+active surveillance should be encouraged to have a confirmatory biopsy within two years of 
+initial diagnosis. Further, while guidelines indicate that MRI scan may be considered as a 
+component of active surveillance, data does not support using MRI to replace confirmatory 
+biopsy. Basing the decision for repeat biopsy in men on active surveillance solely on changes 
+in MRI parameters can miss a significant proportion of higher-grade disease. A recent AUA 
+Policy Statement asserted “the current information about mp [multi-parametric] MRI is not 
+suﬃcient to support a role for repeat mpMRI in the absence of any confirmatory biopsy for 
+monitoring men on active surveillance.” Thus, in this patient diagnosed two years ago and 
+managed with active surveillance, repeat prostate biopsy, rather than PSA/DRE/MRI in one 
+year, should be undertaken. Moreover, the AUA Guidelines state, “Tissue based genomic 
+biomarkers [such as Decipher®] have not shown a clear role in active surveillance for localized 
+prostate cancer and are not necessary for follow-up.” Indeed, genomic biomarker testing of the 
+patient’s biopsy tissue after two years on active surveillance would be unlikely helpful in 
+guiding management. ConfirmMDx® is indicated for men without prostate cancer, a previously 
+negative biopsy, and ongoing suspicion for a clinically meaningful prostate cancer. Decipher® 
+genomic biomarker can be used in men with low-risk prostate cancer to determine suitability 
+for active surveillance but would be indicated early after diagnostic biopsy, not two years later. 
+⸻ 
+127. A 61-year-old man with a continent catheterizable urinary diversion for spina bifida had a 
+negative prostate biopsy one year ago for a PSA of 5 ng/mL. His PSA is now 7.4 ng/mL and 
+DRE is normal. To determine whether a repeat biopsy is warranted, the best test is: 
+    A. Prolaris®. 
+    B. Decipher®. 
+    C. Oncotype Dx®. 
+    D. SelectMDx®. 
+    E. ConfirmMDx®. 
+ANSWER=E 
+For men with a previously negative prostate biopsy, there are several available biomarkers to 
+risk-stratify the likelihood of detecting high-grade cancer on repeat biopsy, including serum 
+(4kScore®, prostate health index [PHI]), urinary (PCA3®, ExoDx®, and Select MDx®), and 
+tissue (Confirm MDx®). In addition, MRI imaging may be used in this setting as well. Confirm 
+MDx® (epigenetic evaluation of hypermethylation in three genes) evaluates prostate tissue 
+from the previous negative biopsy (within prior 30 months) to predict the likelihood of cancer on 
+a subsequent biopsy. Select MDx® evaluates mRNA in the urine after DRE, but since this man 
+has a urinary diversion, his urine would not contain MRNA from his prostate. Decipher® (Mrna 
+expression of 22 genes), Prolaris® (mRNA expression of cell cycle progression genes), and 
+Oncotype Dx® are biopsy-based genomic tests available after the diagnosis of prostate cancer 
+to predict the likelihood of adverse pathology, metastasis or cancer-specific mortality, but are 
+not indicated prior to the diagnosis of prostate cancer. 
+⸻ 
+
+
+
+[[PAGE 6]]
+146. Three weeks following robotic prostatectomy and pelvic lymphadenectomy, a 58-year-old 
+man develops unilateral leg swelling and is diagnosed with an acute deep vein thrombosis 
+(DVT). Vital signs are normal. Apixaban is started. There is no family history of DVT. Subsequent 
+management should include: 
+    A. chest CT scan. 
+    B. pelvic CT scan. 
+    C. conversion to coumadin. 
+    D. at least one year of anticoagulation. 
+    E. evaluation for hypercoagulability. 
+ANSWER=B 
+Following prostatectomy and lymphadenectomy, unilateral DVT (deep vein thrombosis) after 
+surgery should prompt imaging of the pelvis to rule out pelvic collections such as lymphocele 
+or abscess which can lead to venous outflow obstruction and DVT. For example, in a 
+randomized trial of 500 men evaluating DVT prophylaxis prior to prostatectomy (PREVENTER), 
+of which 84% also underwent lymphadenectomy, all ten patients with thromboembolic events 
+occurred in those having lymphadenectomy. Without respiratory symptoms and normal vital 
+signs, chest imaging to rule-out pulmonary embolism (PE) is not required. For patients with 
+uncomplicated DVT, the American Society of Hematology (ASH) guideline panel suggests 
+oﬀering home treatment over hospital treatment and using direct oral anticoagulants (DOACs) 
+over Vitamin K antagonists (VKAs). For primary treatment of patients with DVT and/or PE, 
+whether provoked by a transient risk factor, by a chronic risk factor, or unprovoked, the ASH 
+guideline suggests using a shorter course (3-6 months) over a longer course (6-12 months) of 
+anticoagulation for primary treatment. If this was a recurrent or unprovoked DVT or if there was 
+a family history of DVT/PE, hypercoagulability work-up should be considered. 
+⸻ 
+2023 
+30 . A 72-year-old man on ADT has diﬃculty voiding 30 months following brachytherapy for 
+localized prostate cancer and undergoes TURP. Before brachytherapy, his prostate volume was 
+30 mL, his PSA was 5.2 ng/mL and IPSS was 7. The factor most likely to correlate with 
+incontinence following TURP is: 
+A. pre-operative PSA 
+B. prostate volume. 
+C. treatment with ADT, 
+D. time since brachytherapy. 
+E. pre-operative IPSS 
+ANSWER=D 
+Rates of incontinence can be high in patients undergoing TURP following brachytherapy (at 
+least 189%). The presence of obstructive symptoms at the time of TURP and a period of at 
+least two years since brachytherapy are associated with a greater likelihood of incontinence. 
+Treatment with ADT, prostate size, pretreatment IPSS, dosage of brachytherapy, and pre-
+treatment PSA do not seem to aﬀect the likelihood of incontinence. 
+⸻ 
+73. A 64-year-old man has a biochemical recurrence three years after radical prostatectomy for 
+pT3N0R1 Gleason 4+4-8 prostate cancer. His PSA is 0.5 ng/ml. The imaging study associated 
+with the greatest sensitivity for detecting a lymph node recurrence is: 
+    A 18F-fluciclovine PET-CT. 
+
+
+
+[[PAGE 7]]
+    B. fluorodeoxyglucose (FDG) PET-CT. 
+    C. Ga-PSMA PET-CT. 
+    D. multiparametric MRI scan of pelvis. 
+    EC-choline PET-CT. 
+ANSWER =C 
+PET/CT has demonstrated superiority (compared to conventional imaging) in the detection of 
+local or distant recurrence after radical prostatectomy. PET scan with PSMA or fluciclovine 
+outperforms CT/MRI and bone scan for the assessment of local recurrence, nodal disease, and 
+distant metastases. While PET with FDG can identify local recurrence and distant metastases 
+and the probability of a positive scan increases with PSA level, it has lower sensitivity 
+compared to PSMA or fluciclovine, particularly at low PSA levels (ie., 0.5 ng/mL). In a direct 
+comparison of 18F-fluciclovine with 68Gallium-PSMA PET, the 68Ga-PSMA PET tracer was 
+superior. In terms of imaging biochemical recurrence, comparative studies suggest 18F-
+fluciclovine oﬀers slightly improved sensitivity and specificity over 11C-choline across a wide 
+range of serum PSA values. While PSMA PET has not been directly compared to 11C-choline, 
+available data suggests it is likely superior. Multiparametric MRI performs well in detecting local 
+recurrence, even at relatively low PSA levels, but would not be as good as PET imaging for 
+identifying any site of recurrence. 
+⸻ 
+77. A 68-year-old man with favorable intermediate-risk prostate cancer is deciding between 
+surveillance and treatment. He requests additional prognostic genetic data to inform his 
+decision. The next step is: 
+    A. Decipher, 
+    B. Confirm MDXTM 
+    C. BRCA1 testing. 
+    D. polygenic risk score. 
+    E. ExoDx 
+ANSWER =A 
+Multiple tissue-based genomic biomarkers have been shown to independently provide 
+prognostic information for men with newly diagnosed localized prostate cancer: Decipher, 
+Prolaris, and OncotypeDx. For select patients, such as those deciding between surveillance or 
+treatment, they can provide supplemental and complementary information to standard clinical 
+and pathologic characteristics. Confirm MDx is a tissue-based epigenetic analysis on biopsy 
+tissue in men with a previously negative biopsy (within the past 30 months) to assess the 
+likelihood of finding cancer on a repeat biopsy. BRCA1 testing is a germline pathogenic 
+mutation which has been associated with a higher likelihood of being diagnosed with prostate 
+cancer but has not been associated with a higher likelihood of aggressive disease 
+characteristics and therefore has no known role in this clinical setting. Polygenic risk score 
+assesses germline small nucleotide polymorphisms (SNPs) and has been associated with 
+prostate cancer risk but not associated with disease characteristics nor integrated into post-
+diagnosis counseling. ExoDx is a urine-based test for men undergoing prostate cancer 
+screening to assess the likelihood of high-grade prostate cancer and can be used to determine 
+the need for prostate biopsy 
+⸻ 
+85 . A 68-year-old man with advanced prostate cancer has new onset hypertension and mild 
+peripheral edema. He takes abiraterone acetate, metformin, and simvastatin. A complete 
+metabolic panel is normal except for a potassium of 3.2 mEq/L. The next step is 
+
+
+
+[[PAGE 8]]
+A start amlodipine. 
+B. start hydrochlorothiazide. 
+C. start prednisone. 
+D. stop metformin. 
+E. stop simvastatin 
+ANSWER =C 
+The patient has secondary hypertension due to the accumulation of mineralocorticoid 
+precursors precipitated by abiraterone acetate therapy. The treatment is the co-administration 
+of low-dose prednisone. The initial step in cortisol synthesis, the conversion of cholesterol to 
+pregnenolone, is stimulated by ACTH, which is regulated by cortisol in a negative feedback 
+loop. Blockade of CYP 17 by abiraterone leads to decreased cortisol production, which results 
+in increased ACTH and as a consequence increase in the production of the CYP 17 precursor 
+corticosterone. Corticosterone is a weak inhibitor of ACTH production but a moderate 
+mineralocorticoid. The excess mineralocorticoid activity leads to fluid retention, hypertension, 
+and hypokalemia. The administration of small doses of a steroid, such as prednisone, can 
+reactivate the negative feedback loop, thus decreasing the level of the precursor 
+mineralocorticoid corticosterone. Amlodipine is a calcium channel blocker that is an 
+appropriate management for essential hypertension but may worsen the peripheral edema. 
+Hydrochlorothiazide is a diuretic that is an appropriate management for essential hypertension 
+but may exacerbate the hypokalemia. Stopping metformin, an oral hypoglycemic, or 
+simvastatin, a statin, will not resolve the hypertension, edema, or hypokalemia. 
+⸻ 
+98. Severe CKD is associated with elevated 
+    A. total PSA. 
+    B. free PSA 
+    C. proPSA 
+    D. prostate health index (phi). 
+    E. 4Kscore 
+ANSWER =B 
+Compared to controls, absolute levels of free PSA and percent free PSA ratios (free/total PSA) 
+are elevated in men with severe CKD. Renal dysfunction is not associated with levels of total 
+PSA or other PSA isoforms such as proPSA. Free PSA is a component of the screening 
+biomarkers prostate health index and 4Kscore. Therefore, in men with severe CKD, it would 
+lead to an artificially lower estimated risk of cancer. 
+⸻ 
+112. For nerve sparing versus non-nerve sparing robotic-assisted radical cystectomy, the 
+dissection diﬀers at the: 
+    A posterior prostate. 
+    B. seminal vesicle. 
+    C. space of Retzius. 
+    D. anterior bladder pedicle. 
+    E. posterior bladder pedicle. 
+ANSWER =B 
+During male radical cystectomy, the posterior dissection between the prostate and the rectum 
+is completed toward the apex, similar to radical prostatectomy. With nerve sparing, the seminal 
+vesicles are released with particular emphasis on dissecting out the lateral extent of the 
+
+
+
+[[PAGE 9]]
+seminal vesicles. This is critical to thinning out the lateral pedicle of the prostate for nerve 
+sparing. The dissection to release the bladder from the abdominal wall (space of Retzius) and 
+the anterior and posterior bladder pedicle dissections are carried out in a similar manner, 
+regardless of nerve sparing. However, after the posterior bladder dissection, the neurovascular 
+bundle is released laterally from the prostate starting with high ligation and division of the 
+lateral pedicle of the prostate; hence, the significance of the need for lateral seminal vesicle 
+dissection with nerve sparing, which is extraneous and not routinely performed during a non-
+nerve sparing robotic-assisted radical cystectomy. 
+⸻ 
+117. A 65-year-old man has ESRD on dialysis for five years, CHF with an ejection fraction of 
+25%, and is not eligible for a kidney transplant. His PSA is 18 ng/mL, DRE is normal, and 
+biopsy shows 3 cores of Gleason 4+4-8 prostate cancer. He is asymptomatic and a PSMA 
+PET-CT scan is without evidence of metastases. The next step is 
+    A. observation. 
+    B. XRT to the prostate. 
+    C. XRT to the prostate with 36 months of ADT. 
+    D. intermittent ADT. 
+    E. continuous ADT. 
+ANSWER =A 
+This man has ESRD on dialysis, severe CHF, isn’t eligible for organ transplant, and has a limited 
+life expectancy. According to the AUA Guidelines, in asymptomatic patients with clinically 
+localized prostate cancer and life expectancy less than five years, clinicians should recommend 
+observation. Treatment with XRT, surgery, ablation, ADT alone, or any combination is not 
+warranted. If local symptoms were present, the AUA Guidelines state: clinicians may 
+recommend ADT alone for patients with high-risk, clinically localized prostate cancer with local 
+symptoms and limited life expectancy 
+⸻ 
+133 . A 64-year-old man with a mechanical heart valve on coumadin, multiple previous deep 
+vein thromboses, frailty, and transportation diﬃculties has metastatic castration-sensitive 
+prostate cancer, including multifocal vertebral lesions. He is asymptomatic. The most 
+appropriate form of initial and ongoing ADT is 
+A leuprolide, 
+B. degarelix 
+C. relugolix. 
+D. abiraterone acetate. 
+E bilateral orchiectomy. 
+ANSWER = C 
+Initial treatment of metastatic castration-sensitive prostate cancer includes ADT combined with 
+either apalutamide, enzalutamide, docetaxel, or abiraterone. ADT can consist of LH-RH 
+agonists such as leuprolide, goserelin, triptorelin, or histrelin, LH-RH antagonists such as 
+degarelix and relugolix, or surgical orchiectomy. In the setting of spinal metastases, LH-RH 
+agonists can induce a flare with an increased risk of spinal cord compromise. Therefore, pre-
+treatment with an androgen receptor (AR) antagonist (.e. bicalutamide), treatment with an LH-
+RH antagonist, or surgical orchiectomy would be recommended. Since this man has many 
+serious medical conditions, is on coumadin, and has DVTs, orchiectomy is not optimal. 
+Abiraterone is not indicated as primary ADT but is often combined with traditional ADT as 
+front-line therapy for metastatic castration-sensitive prostate cancer. However, risks of 
+
+
+
+[[PAGE 10]]
+abiraterone include HTN, hypokalemia, and lower extremity edema, a condition he already has. 
+Leuprolide would not be indicated in the setting of vertebral lesions, due to risk of spinal cord 
+compromise, unless pre-treatment with an androgen receptor antagonist was instituted. 
+Degarelix (a GnRH antagonist) is an option for ADT but requires appointments for injection. Due 
+to his frailty and diﬃculty with transportation to medical appointments, relugolix (an oral 
+gonadotropin-releasing hormone antagonist) would be the recommended option. In the HERO 
+randomized trial of men with advanced prostate cancer requiring ADT, relugolix was compared 
+to leuprolide (an LH-RH agonist). Relugolix is orally dosed 120 mg daily and leuprolide is 
+injected as a depot, most commonly every three months (other durations available). Relugolix 
+was superior in achieving castration levels of testosterone at day 4 (56% versus 096) and day 
+15 (98% versus 12%) and likelihood of testosterone 20 ng/dL at day 15 (78% versus 19%). 
+Castration levels of testosterone (< 50 ng per deciliter) at 48 weeks was superior for relugoli 
+(96.7% versus 88.89%). The incidence of major adverse cardiovascular events was lower with 
+relugolix (2.99% versus 6.2%). Cancer-specific survival was not assessed in this trial. 
+⸻ 
+134 . Four years after radical prostatectomy and adjuvant XRT, a 75-year-old man has urinary 
+incontinence with activity requiring two pads per day. He denies nocturia and is dry at night. 
+His urinalysis is normal and PVR is 0 mL. He has seen no improvement despite three months of 
+pelvic floor muscle therapy. The next step is 
+A. UDS. 
+B. cystoscopy. 
+C. continue pelvic floor muscle therapy. 
+D. male sling. 
+E. artificial urinary sphincter. 
+ANSWER = B 
+Bothersome urinary incontinence four years after radical prostatectomy is an indication for 
+surgical treatment. This patient has SUI with no obvious signs of an OAB because he is dry at 
+night and has no nocturia, so UDS is not indicated. If he had urgency. nocturia, or leaked at 
+night. UDS could be performed, particularly because of his history of XRT. Pelvic floor therapy 
+is most eﬀective in the first three months and in this case, more therapy is unlikely to help. 
+Male slings are generally not oﬀered to patients with a history of XRT. An artificial urinary 
+sphincter is indicated in this case but only after ruling out bladder or bladder neck pathology. 
+This is why cystoscopy is the best next step. 
+⸻ 
+146 . Prostate health index (phi) and 4Kscore both include total PSA and: 
+A. hk2. 
+B. proPSA. 
+C. free PSA. 
+D. IsoPSATM. 
+E. PCA3. 
+ANSWER = C 
+Prostate health index (phi) and 4Kscore® are both serum tests available to assess the 
+likelihood of prostate cancer on biopsy. Phi includes total PSA, free PSA, and proPSA, 
+4Kscore® includes total PSA, free PSA, hK2 (human kallikrein 2), and intact PSA. IsoPSATM is 
+a separate blood test assessing prostate cancer risk, using a structure-based assay to analyze 
+diﬀerent PSA isoforms. PCA3 is a urine-based biomarker assessing likelihood of prostate 
+cancer.
+
+
+
+[[PAGE 11]]
+SASP 2024 
+Q9. A 55-year-old man has a TRUS prostate biopsy which reveals small cell carcinoma. 
+Metastatic work-up is negative. The next step is: 
+A. radical prostatectomy. 
+B. LH-RH agonist. 
+C. cystoprostatectomy. 
+D. XRT. 
+E. chemotherapy. 
+ANSWER = E 
+Small-cell carcinoma of the prostate carries a very poor prognosis. In most patients, the course 
+is rapidly fatal. Most patients present with rapid onset of symptoms indistinguishable from 
+other causes of bladder outlet obstruction. Systemic constitutional symptoms are reported in 
+about 10% of cases. Chemotherapy in combination with surgery or radiation appears to be the 
+most important component of management. Neither radiation nor surgery alone is effective, 
+given the high risk of developing metastatic disease. Moreover, these tumors are generally not 
+hormonally sensitive. Therefore, LH-RH agonist therapy is not effective. 
+⸻ 
+Q16. A 67-year-old man has a rectourethral fistula one year after cryotherapy for localized 
+prostate cancer. An initial fulguration failed and six months ago, he underwent proximal 
+colostomy and suprapubic tube placement. He continues to have urine leakage per rectum and 
+recurrent UTIs. Biopsy of the prostate shows no cancer and serum PSA is 0.3 ng/mL. The next 
+step is: 
+A. pelvic exenteration. 
+B. transabdominal repair. 
+C. urinary diversion. 
+D. salvage prostatectomy. 
+E. York Mason transrectal, trans-sphincteric repair. 
+ANSWER = E 
+A rectourethral fistula is relatively low in the pelvis and is best managed by the posterior-
+transanal repair (York-Mason) approach, in which the posterior anal sphincter is split to provide 
+good exposure of the anterior rectal wall. The fistula site can then be excised with a multilayer 
+closure. Transabdominal repair is difficult in this setting due to the location deep within the 
+pelvis, and this type of fistula is better repaired through the posterior-transanal approach. A 
+urinary diversion or pelvic exenteration may need to be considered, but only if attempts for 
+primary repair have failed. This patient’s PSA is < 0.5 ng/mL, and he is likely to stay cancer-
+free, so salvage prostatectomy or pelvic exenteration should not be considered for cancer 
+control. 
+⸻ 
+Q19. A 74-year-old man has bloody urethral discharge one year following a radical 
+cystoprostatectomy and ileal conduit for bladder cancer. Physical exam, CXR, and CT scan of 
+the abdomen and pelvis are normal. Urethroscopy and biopsy shows CIS in the bulbar urethra. 
+The next step is: 
+A. pembrolizumab. 
+B. intraurethral 5-FU. 
+C. intraurethral BCG. 
+D. transurethral fulguration. 
+
+
+
+[[PAGE 12]]
+E. total urethrectomy. 
+ANSWER = E 
+Urethral recurrence following cystectomy occurs in 4-15% of patients. Close follow-up of the 
+urethral remnant, including cytology, is important. The most common symptom of urethral 
+recurrence is a bloody urethral discharge and has been reported in up to 80% of patients. A 
+positive urethral cytology and/or biopsy is an indication for urethrectomy which should include 
+the fossa navicularis and meatus. The most important risk factor for urethral recurrence is the 
+presence of prostatic stromal invasion in men and bladder neck involvement in women. 
+Intraurethral 5-FU, BCG or transurethral fulguration are not as effective as urethrectomy and 
+are not indicated when preservation of the urethra has little functional value. Similarly, there is 
+no data to support the use of pembrolizumab in this clinical scenario. 
+⸻ 
+Q29. A healthy, 72-year-old man has a PSA of 5.2 ng/mL. He is diagnosed with Gleason 
+4+3=7, cT2b prostate cancer involving 3 of 12 cores. He elects external beam XRT and should 
+also receive: 
+A. no additional therapy. 
+B. six months of an LH-RH agonist. 
+C. two years of an LH-RH agonist. 
+D. six months of daily bicalutamide 150 mg. 
+E. concomitant brachytherapy. 
+ANSWER = B 
+The patient should undergo six months of an LH-RH agonist since he has unfavorable 
+intermediate risk prostate cancer according to the AUA/SUO 2022 and the NCCN 1.2023 
+prostate cancer treatment guidelines. When considering external beam XRT for an unfavorable 
+intermediate risk patient, four to six months of hormonal therapy combined with conventional-
+dose XRT has been shown to improve overall and disease-specific survival in randomized 
+trials. Thus, no additional therapy would be inappropriate management. Patients with 
+contraindications to ADT should get brachytherapy boost. Longer regimens, ranging from 18 to 
+36 months, have been proven beneficial for high-risk patients but do not appear to have 
+incremental benefit over the short course for intermediate risk patients. High-dose anti-
+androgen mono therapy, such a bicalutamide 150 mg daily, is associated with gynecomastia, 
+which requires pre-treatment breast irradiation or concurrent treatment with selective estrogen 
+receptor modulator, making it less favorable than an LH-RH agonist. While concomitant 
+brachytherapy boost would be an option, AUA/SUO 2022 guidelines still recommend four to 
+six months of ADT with this regimen. 
+⸻ 
+Q58. A 78-year-old man undergoes an artificial urinary sphincter (AUS) for severe SUI following 
+radical prostatectomy and adjuvant XRT for prostate cancer. He has a 4 cm cuff placed around 
+the distal bulbar urethra. The risk factor which places him at highest risk for urethral erosion is: 
+A. age. 
+B. cuff size. 
+C. cuff location. 
+D. pelvic XRT. 
+E. history of radical prostatectomy. 
+ANSWER = D 
+
+
+
+[[PAGE 13]]
+Urethral erosion is a devastating complication of AUS placement which requires explantation. 
+Patients classified as high risk for cuff erosion following AUS placement are defined as patients 
+that have undergone: XRT, a prior urethroplasty, multiple endoscopic treatments for bladder 
+neck contracture or urethral stricture, prior urethral stent placement, or have a history of 
+erosion or infection in a previous AUS. There is also a significantly increased risk of erosion 
+with prolonged indwelling catheterization or use of either a 3.5 cm or trans-corporal cuff 
+compared to a standard 4 cm cuff. No increased risk of erosion has been found related to age, 
+proximal or distal bulbar urethral placement of the AUS, or prior radical prostatectomy. 
+⸻ 
+Q86. Three years after XRT for prostate cancer, a 50-year-old man has a PSA increase to 4.2 
+ng/mL. Prostate biopsy demonstrates high-volume disease (ungraded due to previous XRT). 
+PSMA PET scan is shown. The next step is: 
+A. bone biopsy. 
+B. stereotactic body radiation (SBRT) to bone. 
+C. abiraterone and docetaxel. 
+D. degarelix and enzalutamide. 
+E. salvage prostatectomy. 
+ANSWER = E 
+The patient has biopsy-proven recurrence after definitive XRT. There is evidence of high-
+volume disease which is localized to the prostate. The PSMA PET does not show evidence of 
+disease outside of the prostate; the uptake in the liver, spleen, and kidneys is physiologic. A 
+bone biopsy is unnecessary given the imaging findings. Similarly, SBRT to bone would be 
+inappropriate. Systemic therapy (i.e., abiraterone and docetaxel, degarelix, and enzalutamide) 
+would not be indicated with disease localized to the prostate without metastatic disease. Of 
+the options given, the preferred treatment would be salvage prostatectomy. Other management 
+options might include HDR brachytherapy, prostate ablative therapy, or surveillance. 
+Q91. A 57-year-old man with a PSA of 5 ng/mL has cT2a prostate cancer, one core with 3 mm 
+of Gleason 3+4=7 and one core with 2 mm of Gleason 4+3=7. Erectile function is a high 
+priority. The next step is: 
+
+
+
+[[PAGE 14]]
+ 
+A. active surveillance. 
+B. radical prostatectomy. 
+C. brachytherapy. 
+D. XRT. 
+E. XRT with 18 months of ADT. 
+ANSWER = D 
+According to the AUA and NCCN Guidelines, this patient has unfavorable intermediate-risk 
+prostate cancer, although there is a low volume of Gleason pattern 4. Treatment options 
+include surgery, XRT + ADT (four to six months), or XRT +/- brachytherapy +/- ADT (four to six 
+months). Since he has low volume Gleason pattern 4 (similar or lower risk profile compared to 
+many favorable intermediate-risk patients) and prioritizes erectile function, ADT would not be 
+mandatory. Since he has unfavorable intermediate risk, neither active surveillance nor 
+brachytherapy are indicated. Based on patient-reported outcomes, rates of erectile dysfunction 
+are lower following XRT compared to surgery. 
+⸻ 
+Q97. Three years after XRT for prostate cancer, an 80-year-old man with a history of falls has a 
+PSA increase from 1.7 to 3.8 ng/mL over six months while on leuprolide acetate. Testosterone 
+is 15 ng/dL and metastatic evaluation is negative. The next step is: 
+A. enzalutamide. 
+B. darolutamide. 
+C. relugolix. 
+D. abiraterone. 
+E. sipuleucel-T. 
+
+
+
+[[PAGE 15]]
+ANSWER = B 
+This patient has non-metastatic castration-resistant prostate cancer (nmCRPC), defined by a 
+rise in PSA, castrate levels of testosterone, and no radiographic evidence of metastatic 
+disease. For such patients who are at high risk for developing metastatic disease (PSA 
+doubling time < 10 months), AUA Guidelines advise that clinicians offer apalutamide, 
+darolutamide, or enzalutamide, all FDA-approved for nmCRPC. These agents are nonsteroidal 
+anti-androgens that bind directly to the ligand-binding domain of the androgen receptor (AR) 
+and inhibit AR nuclear translocation, DNA binding, and transcription. As an example, the 
+efficacy of darolutamide among patients with non-metastatic CRPC was demonstrated in the 
+Phase 3 ARAMIS trial, in which the median metastases-free survival was 40.4 months with 
+darolutamide versus 18.4 months in the placebo group (HR 0.41; 95% CI 0.34-0.50; p<0.001). 
+Importantly, the relative toxicity profiles of these medications must be considered in treatment 
+selection. In particular, darolutamide has a distinct structure which results in low penetration of 
+the blood-brain barrier. As such the risks of falls (4.2% vs 4.7%), seizures (0.2% vs 0.2%), 
+dizziness (4.5% vs 4.0%), and cognitive disorders (0.4% vs 0.2%) were similar among patients 
+treated with darolutamide compared with the placebo arm of the trial. In contrast, compared to 
+patients who received placebo, patients treated with enzalutamide in the PROSPER trial had a 
+higher risk of falls (18% vs 5%) as well as cognitive and memory impairment (8% vs 2%). Thus, 
+for this patient with a history of falls, darolutamide would be preferable. Meanwhile, 
+abiraterone, an inhibitor of the CYP17 enzyme, is indicated for the management of patients 
+with metastatic prostate cancer — both castration-sensitive and castration-resistant — but is 
+not FDA approved for men with non-metastatic CRPC and is not recommended by the AUA 
+guidelines in this disease space. Likewise, the AUA Guidelines specifically recommend against 
+systemic chemotherapy (i.e., docetaxel) or immunotherapy (i.e., sipuleucel-T) for patients with 
+non-metastatic CRPC outside of the context of a clinical trial due to the concern regarding the 
+risk of serious adverse events without high quality evidence supporting efficacy. 
+⸻ 
+Q101. An 81-year-old man has progression of prostate cancer bone metastases on first-line 
+therapy with leuprolide and abiraterone. Testosterone is 18 ng/dL, and other serum laboratory 
+studies are normal. Genetic testing of the tumor reveals a pathogenic mutation in BRCA2, no 
+mismatch repair-deficiency, and that the tumor is not microsatellite instability high. The next 
+step is: 
+A. darolutamide. 
+B. apalutamide. 
+C. olaparib. 
+D. pembrolizumab. 
+E. cabazitaxel. 
+ANSWER = C 
+This patient has metastatic castration-resistant prostate cancer (mCRPC). Guidelines 
+recommend that such patients be offered germline and somatic tumor testing to potentially 
+inform prognosis, facilitate counseling regarding family risk, and identify options for targeted 
+therapies. Indeed, defects in DNA repair genes have been reported in up to 30% of tumors 
+from men with mCRPC. The finding of alterations in homologous recombination DNA repair 
+genes (i.e. BRCA1/2, ATM), microsatellite instability (MSI), or deficient mismatch repair (MMR) 
+may be utilized to guide future treatments. For example, the PARP inhibitor olaparib was 
+demonstrated in the PROfound trial to improve progression-free survival in patients with 
+mCRPC who have deleterious mutations in homologous repair genes and who have 
+experienced disease progression on abiraterone or enzalutamide. As such, AUA (and NCCN) 
+Guidelines support offering olaparib to such patients, as represented in the case here. 
+Meanwhile, pembrolizumab may be utilized for men with MMR or MSI-high mCRPC but would 
+
+
+
+[[PAGE 16]]
+not be indicated in the patient here without these genetic features. Likewise, cabazitaxel 
+represents an option for mCRPC patients who have received prior docetaxel chemotherapy but 
+would not be indicated herein. Darolutamide and apalutamide are nonsteroidal anti-androgens 
+which bind directly to the ligand-binding domain of the androgen receptor (AR) and inhibit AR 
+nuclear translocation, DNA binding, and transcription. These agents are indicated for select 
+patients with non-metastatic CRPC and, for apalutamide, patients with metastatic hormone-
+sensitive prostate cancer, but not in the management of patients with mCRPC. 
+⸻ 
+Q106. A 52-year-old man has a PSA of 1.8 ng/mL with a mildly enlarged smooth prostate on 
+DRE. Last year, his PSA was 1.6 ng/mL. He takes tamsulosin for well-controlled LUTS and 
+finasteride 1 mg for alopecia. The next step is: 
+A. PSA in one year. 
+B. discontinue finasteride and repeat PSA. 
+C. ConfirmMDx®. 
+D. MRI scan of prostate. 
+E. 10-core prostate biopsy. 
+ANSWER = D 
+Finasteride (1 mg or 5 mg) decreases the PSA by an average of 50%, so this man’s adjusted 
+PSA is 3.6 ng/mL. Median PSA of men in their 50’s is 0.9 ng/mL. According to NCCN 
+Guidelines, a PSA > 3 ng/mL warrants a multiparametric MRI scan (if available) or biomarker. 
+Given his high age-specific PSA and elevated level the year prior, further investigation at this 
+time rather than simply continued monitoring with a repeat PSA in one year is warranted. There 
+is no indication to discontinue the finasteride and repeat the PSA. Biomarkers such as 
+4Kscore® prostate health index (PHI), Select MDx, ExoDx™ (and others) would be reasonable 
+options, although Confirm MDx® is a tissue-based biomarker only indicated for men with a 
+previously negative biopsy. While proceeding to biopsy without further evaluation at this time 
+would be reasonable as well, a 12-core (or more) sampling would be the standard-of-care. 
+⸻ 
+Q119. A 58-year-old man is diagnosed with early-stage prostate cancer. The strongest 
+contraindication to active surveillance is: 
+A. age. 
+B. HGPIN. 
+C. cribriform morphology. 
+D. family history of ovarian and breast cancer. 
+E. prostatitis requiring antibiotics after biopsy. 
+ANSWER = C 
+Cribriform morphology and intraductal carcinoma are two aggressive pathological variants 
+which predict for metastasis and death due to prostate cancer. These are the strongest 
+contraindications of the pathologic outcomes listed. Age is not a predictor of failing active 
+surveillance. HGPIN does not increase his risk for disease progression. A family history of 
+breast and ovarian cancer is incorrect because the patient does not have a diagnosis of 
+BRCA2 or any other known genetic risk factor. Prostatitis after biopsy once is not a 
+contraindication to another biopsy done transrectally or transperineally.
+
+
+
+[[PAGE 17]]
+SASP 2025 
+7. Five years after prostatectomy for prostate cancer, a 63-year-old man has a rising PSA 
+despite castrate levels of testosterone on LH-RH agonist therapy. His PSA doubling time is six 
+months. The remaining metastatic evaluation is negative. The next step is: 
+    a. Switch to LH-RH Antagonist 
+    b. Bicalutamide 
+    c. Ketoconazole 
+    d. Apalutamide 
+    e. Sipuleucel-T 
+Ans: D 
+Rationale: This man has non-metastatic castration-resistant prostate cancer (CRPC) since his 
+PSA is rising despite adequate androgen deprivation therapy (ADT) and castrate levels of 
+testosterone with a negative metastatic evaluation. Apalutamide is a next-generation anti-
+androgen that has been found to significantly improve metastasis-free survival when compared 
+to placebo for men with non-metastatic CRPC. Apalutamide, darolutamide, or enzalutamide 
+are now recommended as first-line therapy in the latest version of the AUA Guidelines for non-
+metastatic CRPC. Bicalutamide is no longer recommended as first-line therapy, and 
+ketoconazole is no longer recommended for patients who do not have metastatic disease. 
+Since the patient has castrate levels of testosterone, switching to an LH-RH antagonist is not 
+indicated. Sipuleucel-T is indicated only in the setting of non-symptomatic or minimally 
+symptomatic metastatic CRPC. 
+⸻ 
+38. A man with castration-resistant metastatic prostate cancer receives oral abiraterone 
+acetate and prednisone. The toxicity most likely to require dose reduction or discontinuation is: 
+    a. Hypertension 
+    b. Fluid retention 
+    c. Hypokalemia 
+    d. Hepatotoxicity 
+    e. Nephrotoxicity 
+Ans: D 
+Rationale: Abiraterone acetate is an oral CYP-17 lyase and hydroxylase inhibitor indicated for 
+the treatment of men with castration-resistant metastatic prostate cancer post-docetaxel 
+treatment. The blockade of CYP-17 inhibits androgen biosynthesis at all sites as well as the 
+biosynthesis of corticosteroids and can cause upregulation of ACTH and resultant 
+hypersecretion of mineralocorticoids. Increased mineralocorticoids can cause hypertension, 
+fluid retention, and hypokalemia. It is co-administered with prednisone. The most serious 
+adverse event associated with its administration is hepatotoxicity, which can be severe and 
+potentially life-threatening. Liver enzymes and electrolytes must be checked frequently (every 
+two weeks for the first three months) when initiating the medication. There is no associated 
+renal toxicity. Fatigue, hypokalemia, and fluid retention are relatively common side effects but 
+typically do not require dose reduction. 
+⸻ 
+48. A 64-year-old man with PSA of 7.0 ng/mL has cT1c Gleason 3+3=6 adenocarcinoma in 
+10% of one core from the right base. MRI scan was not done prior to biopsy. He chooses 
+active surveillance and MRI scan three months later is shown. The next step is: 
+    a. PSA and office visit every 6 months 
+
+
+
+[[PAGE 18]]
+    b. Oncotype DX 
+    c. Repeat systematic biopsy in one year 
+    d. Systematic biopsy with targeted cores from the right transition zone 
+    e. Systematic biopsy with targeted cores from the anterior prostate 
+Ans: E 
+Rationale: The T2 image of the MRI shows an abnormality in the anterior prostate which is dark 
+and also suspicious on the Apparent Diffusion Coefficient Map (ADC) for prostate cancer 
+(PIRADS 4). The MRI findings suggest that a high-grade prostate cancer in the anterior prostate 
+may have been missed on the standard 12 core biopsy which would not have sampled the 
+anterior prostate. Given the suspicious findings on MRI, the correct answer is to proceed with 
+another biopsy obtaining additional cores from the suspicious area in the anterior prostate. A 
+repeat 12 core biopsy would not sample the suspicious area thus would give false reassurance 
+that continued active surveillance is safe. Over sampling the area of the right transition zone, 
+when this appears normal on MRI, is unlikely to provide additional actionable information. 
+Although an Oncotype Dx® can be used to risk stratify patients considering active surveillance 
+it would not be the next step in a patient with a suspicious MRI. Repeat evaluation in three 
+months with a PSA and rectal examination would not be appropriate in a patient with such a 
+suspicious MRI. 
+⸻ 
+52. PARP inhibitors (poly-adenosine diphosphate [ADP]-ribose polymerase inhibitors) target 
+tumors with defects in the pathway involving: 
+    a. Androgen regulated growth 
+    b. AKt/mTOR 
+    c. DNA Repair 
+    d. Mitotic spindle generation 
+    e. Tyrosine kinase receptor signaling 
+Ans: C 
+Rationale: PARP inhibitors (poly-adenosine diphosphate [ADP]-ribose polymerase inhibitors) 
+have shown activity in tumors with defects in DNA repair capabilities. Specifically, the PARP 
+inhibitor olaparib is approved for the treatment of ovarian cancer with a BRCA1/2 mutation. 
+PARP inhibitors have produced durable responses in patients with metastatic castration-
+resistant prostate cancer associated with BRCA2 germline mutations and in the subset of 
+patients with metastatic castration-resistant prostate cancer and somatic gene mutations in 
+DNA repair genes (BRCA1/2, ATM, Fanconi’s anemia genes and CHEK2) as detected by next 
+generation sequencing. Drugs such as abiraterone and enzalutamide target the androgen 
+pathway. The mTOR inhibitors, temsirolimus and everolimus, are approved for the treatment of 
+metastatic kidney cancer. Microtubule inhibitors, including the taxanes (docetaxel), target the 
+mitotic spindle. Tyrosine kinase inhibitors, such as sunitinib, pazopanib, and sorafenib, target 
+tyrosine kinase receptor signaling and are all approved for treating metastatic renal cancer. 
+⸻ 
+56. A 61-year-old man develops complete erectile dysfunction following radical prostatectomy 
+and has placement of a two-piece inflatable penile prosthesis. Three months after implantation, 
+he complains of decreased penile size and inability to satisfy his partner. Examination 
+demonstrates a functional prosthesis. The best treatment is: 
+    a. Referral to a sex therapist 
+    b. Combination therapy with sildenafil 
+    c. Combination therapy with intraurethral alprostadil 
+
+
+
+[[PAGE 19]]
+    d. Upsize to larger semi-rigid prosthesis 
+    e. Remove implant and implant a three-piece inflatable prosthesis 
+Ans: A 
+Rationale: Over 85% of patients and 70% of partners rate satisfaction following placement of 
+penile prosthesis as “very high.” That being said, there are still patients who have significant 
+problems with establishing intimacy following the diagnosis and treatment of prostate cancer. 
+Some patients note a significant decrease in penile size following radical prostatectomy. In this 
+patient with no problems noted with his implant, evaluation, and treatment by a sex therapist 
+would be the best treatment. Combination therapy with a PDE5 inhibitor or alprostadil can 
+increase glanular engorgement but are not FDA-approved for this indication and would not 
+necessarily help with partner issues. There is no need to change out the prosthesis for a 
+different device if it has been properly sized and implanted. 
+⸻ 
+72. A 60-year-old healthy man is diagnosed with Gleason 4+5=9 prostate cancer. CT scan of 
+the abdomen and bone scan are negative. MRI scan is shown. The next step is: 
+    a. Radium-223 
+    b. Leuprolide acetate and docetaxel 
+    c. Leuprolide acetate and XRT 
+    d. Radical prostatectomy 
+    e. Radical cystoprostatectomy 
+Ans: C 
+Rationale: This patient has locally advanced (cT4), clinical N1 prostate cancer based on 
+radiographic evidence of bladder invasion and an enlarged right pelvic lymph node on the MRI 
+provided. As such, radical prostatectomy would not eradicate the local extent of disease, and 
+cystoprostatectomy would not be the preferred initial management approach. Although a role 
+for chemotherapy in cN1 disease has been investigated, current guidelines support the use of 
+docetaxel with ADT for patients with metastatic prostate cancer. As such, of the options listed, 
+the best treatment would be XRT combined with long-term ADT. Radium-223 is indicated for 
+treating bone metastases in CRPC and would not be indicated for treating locally advanced or 
+nodal disease. 
+⸻ 
+82. An 80 kg man with a creatinine of 2.3 mg/dL and an estimated GFR of 25 mL/min/1.73 m2 
+is scheduled to have an open radical cystoprostatectomy and ileal conduit urinary diversion. 
+Thromboembolic prophylaxis during his hospitalization should include intermittent pneumatic 
+compression stockings and: 
+    a. Early ambulation 
+    b. 5000 IU of unfractionated heparin starting prior to induction of anesthesia 
+    c. 5000 IU of unfractionated heparin starting on postoperative day 1 
+    d. 40mg of enoxaparin starting on postoperative day 1 
+    e. 40mg of enoxaparin starting prior to induction of anesthesia 
+Ans: B 
+Rationale: Patients undergoing radical cystoprostatectomy and urinary diversion are at 
+significant risk of thromboembolic complications, and there is good evidence that the 
+combination of intermittent pneumatic compression stockings and either unfractionated or low 
+molecular weight (LMW) heparin decreases this risk. The optimal prophylaxis weighs the 
+benefit of decreasing thromboembolic events with increased bleeding risk. There is no 
+
+
+
+[[PAGE 20]]
+complete agreement on the optimal choice of drug or duration of therapy. However, there is 
+growing evidence that suggests that initiating therapy before induction of anesthesia is 
+important. The duration of therapy is also controversial, with increasing evidence that therapy 
+should be continued for up to four weeks postoperatively. Either unfractionated heparin or low-
+molecular weight heparin are suitable choices. The advantage of LMW heparin is that it can be 
+administered once daily. LMW heparin can accumulate in patients with a creatinine clearance 
+less than 30 mL/minute, thus, dose adjustment is necessary. The prophylactic dose of the 
+LMW drug enoxaparin is 1/2 mg/kg once daily in normal renal function. A 40 mg dosage of 
+enoxaparin is double the prophylactic dose and close to the anticoagulation dose for an 80 kg 
+man. Thus, in a patient with renal insufficiency, the best choice is 5000 IU of unfractionated 
+heparin every 8-12 hours starting prior to induction of anesthesia. 
+⸻ 
+88. A 61-year-old man with Gleason 4+3=7 prostate cancer has a nadir PSA of 0.5 ng/mL after 
+XRT and six months of leuprolide. Five years later, his PSA steadily increases to 2.8 ng/mL. 
+PSMA PET scan is negative for metastatic disease. Prostate MRI T2 and apparent diffusion 
+coefficient images are shown. The next step is: 
+    a. Systemic biopsy 
+    b. MRI-fusion biopsy 
+    c. ADT with apalutamide 
+    d. Salvage cryotherapy 
+    e. Salvage prostatectomy 
+Ans: B 
+Rationale: This patient has biochemical recurrence after XRT, defined by the Phoenix 
+Consensus definition as an increase in PSA of at least 2 ng/mL above nadir. Evaluation and 
+management of biochemical recurrence after XRT should incorporate patient as well as clinical 
+factors. This patient represents a candidate for salvage local therapy based on his age, original 
+disease staging, and current PSA. Evaluation of such a patient should include re-staging 
+imaging as well as an assessment for the presence of viable disease within the prostate (i.e., 
+biopsy) in those whose imaging is negative for metastatic disease. Multiparametric MRI may be 
+utilized to identify potentially concerning lesions within the prostate and thereby guide 
+subsequent biopsy. Of note, following XRT, gland atrophy and fibrosis may result in a diffusely 
+decreased T2 signal and thereby render this sequence less reliable for the detection of 
+recurrent tumor. The images here demonstrate an area of slightly more focal T2 hypointensity in 
+the posterior peripheral zone of the mid to lower gland that is associated with moderately 
+restricted diffusion. Overall, the findings are suspicious for recurrent prostate cancer and 
+should be used for a subsequent MRI-guided biopsy. In a patient who would be a candidate for 
+local salvage therapy who has a work-up demonstrating a lesion within the prostate of concern 
+for active cancer, biopsy is indicated. In this case, MRI-fusion targeted biopsy with or without 
+concurrent systematic biopsy would be indicated because of the findings on MRI. Systematic 
+biopsy alone would be insufficient. Meanwhile, apalutamide is a nonsteroidal anti-androgen 
+that binds directly to the ligand-binding domain of the androgen receptor (AR) and inhibits AR 
+nuclear translocation, DNA binding, and transcription. The efficacy of apalutamide among 
+patients with non-metastatic CRPC was demonstrated in the Phase 3 SPARTAN trial and has 
+been FDA approved for use in this setting. However, the agent is not approved for use in 
+patients with castration-sensitive biochemical recurrence as here. Thus, for such a patient 
+without evidence of systemic disease who is a candidate for local therapy, further evaluation 
+with prostate biopsy to establish the presence of disease in the prostate would facilitate 
+offering local therapy, which would represent the patient’s best long-term chance for cure. 
+Nevertheless, prior to initiating salvage local therapy (prostatectomy, cryosurgery, 
+brachytherapy, etc.), viable disease in the prostate should be documented with biopsy. 
+
+
+
+[[PAGE 21]]
+⸻ 
+110. A 57-year-old man underwent radical prostatectomy two years ago for Gleason 4+3=7 
+pT3N0R0 adenocarcinoma of the prostate. His PSA was initially undetectable but now has 
+risen to 0.15 ng/mL. The next step is: 
+    a. Repeat PSA 
+    b. Pelvic MRI scan 
+    c. PSMA PET 
+    d. ADT 
+    e. Salvage XRT 
+Ans: A 
+Rationale: The correct answer is to repeat the PSA based on the AUA Prostate Cancer 
+Guidelines. PSA must be repeated, and the definition of biochemically recurrent prostate 
+cancer is a PSA of 0.2 ng/mL on two sequential tests. Neither additional staging (with MRI scan 
+or PSMA PET) nor initiation of salvage therapies (ADT or salvage XRT) would be indicated prior 
+to confirming the presence of a detectable PSA after surgery. 
+⸻ 
+115. A 66-year-old man has a PSA rise to 0.83 ng/mL four years after prostatectomy for 
+Gleason 4+4=8 pT3a N0 prostate cancer. PSMA PET scan images are shown. The next step is: 
+    a. Pelvic lymph node dissection 
+    b. Pelvic lymph node XRT 
+    c. ADT with docetaxel 
+    d. ADT with apalutamide 
+    e. ADT with lutetium-177 (Pluvicto) 
+Ans: D 
+Rationale: The PSMA PET scan images show small but highly PSMA-avid lymph nodes in the 
+retroperitoneum, making this metastatic disease, i.e., M1a disease rather than N1. (Of note, the 
+ureters are also seen more laterally on both sides because the tracer is excreted in the urine.) 
+The management of M1 disease continues to evolve. Whereas single-agent ADT was used in 
+the past, combination therapy is now the standard of care, with the additional agents 
+depending on the volume of disease, symptoms, comorbidities, etc. Doublet therapy 
+combining ADT with docetaxel, abiraterone, apalutamide, or enzalutamide is associated with 
+improved overall survival and progression-free survival compared to ADT alone in men with 
+metastatic hormone-sensitive prostate cancer. However, unlike in this patient, docetaxel is 
+indicated for higher volume disease. Triplet therapy with ADT plus docetaxel in combination 
+with either abiraterone or darolutamide has been shown to improve overall and progression-
+free survival compared to the doublet of ADT plus docetaxel. While metastasis-directed 
+therapy is sometimes performed in conjunction with systemic treatment or to stave off the 
+need for systemic treatment in the setting of low-volume metastatic disease, pelvic lymph node 
+dissection or pelvic XRT would be inadequate to address the retroperitoneal lymph nodes. 
+Lutetium-177 is indicated for metastatic castration-resistant prostate cancer in men who have 
+progressed after docetaxel and novel hormonal therapies and have PSMA-avid disease, but it 
+is not recommended for hormone-sensitive disease. 
+120. A 72-year-old man on active surveillance for Gleason 3+3=6 prostate cancer develops 
+urinary retention after a surveillance prostate biopsy. He has an 80 gm prostate. He fails two 
+more voiding trials in eight weeks despite tamsulosin 0.8 mg and desires treatment. After 
+replacing his catheter, the next step is: 
+
+
+
+[[PAGE 22]]
+    a. Attempt trial of voiding in 2 weeks 
+    b. Prostate artery embolism 
+    c. Photoselective vaporization of the prostate 
+    d. Focal cryotherapy 
+    e. Radical prostatectomy 
+Ans: C 
+Rationale: This gentleman has a history of LUTS/BPH treated with tamsulosin and is now in 
+urinary retention. He also has low-risk prostate cancer, and therefore, active surveillance is the 
+preferred treatment, making radical prostatectomy and focal cryotherapy incorrect. It is unlikely 
+that he will void satisfactorily without intervention due to the fact that he has already failed two 
+trials of voiding while on maximum alpha blockade. Prostate artery embolization (PAE) is an 
+option for BPH/LUTS if done by those with appropriate training. However, PAE has not been 
+shown to reduce prostate size and may result in changes to the peripheral zone, making MRIs 
+possibly less accurate for men on active surveillance for prostate cancer. Photoselective 
+vaporization (PVP) of the prostate is a treatment for BPH/LUTS with results similar to TURP and 
+has been shown to be effective in men on active surveillance. Treating BPH with PVP in the 
+setting of active surveillance may result in a lower diagnostic burden when following men 
+(fewer MRIs and biopsies on follow-up). This additionally has the added benefit of reducing the 
+prostate size and decreasing symptoms, allowing this man to possibly undergo radiation 
+therapy should he progress on active surveillance. 
+⸻ 
+124. A 60-year-old man has low-grade fevers, abdominal pain, and vomiting two weeks after 
+robotic radical prostatectomy with pelvic node dissection. WBC 13,000/cu mm and creatinine 
+is 1.3 mg/dL (baseline of 0.9 mg/dL). CT urogram is shown. The next step is: 
+    a. Replace urethral catheter 
+    b. Replace urethral catheter and place drain 
+    c. Replace urethral catheter and perform laparoscopic peritoneal window 
+    d. Bilateral PCNT placement 
+    e. Exploratory laparotomy with urethrovesical anastomosis repair and diverting colostomy 
+Ans: B 
+Rationale: This patient has a posterior urethrovesical anastomotic leak with bilateral 
+lymphoceles. The left lymphocele has stranding and is mildly enhancing, concerning for 
+infection. The correct next step is to replace the urethral catheter and drain the left fluid 
+collection. This should allow the leak to resolve and drain the infected lymphoceles. 
+Observation with only urethral catheter placement will not improve his symptoms, and infection 
+in the lymphocele will persist or worsen. Placement of bilateral PCNTs will not address the 
+concern for infected lymphocele and is unnecessarily invasive when urethral catheter 
+placement will allow the urethrovesical anastomosis to heal. Additionally, this is challenging in a 
+decompressed system and puts both kidneys at risk of unnecessary injury. Surgical 
+intervention is not yet warranted and the urethrovesical anastomosis will very likely heal with a 
+urethral catheter in for a longer time. There has been no rectal injury despite the small amount 
+of air in the posterior collection, as seen on the sagittal images, so a colostomy is not needed. 
+The sagittal image clearly shows the contrast coming from the posterior urethrovesical 
+anastomosis and no rectal injury. It is too early to perform a peritoneal window for lymphocele 
+treatment, and conservative measures should be attempted first, such as drain placement.
+
+
+
+[[PAGE 23]]
+51. A 66-year-old man with advanced prostate cancer is starting abiraterone therapy. The 
+addition of prednisone is necessary to: 
+a. decrease inflammatory response and pain. 
+b. reduce nausea and anorexia. 
+c. minimize side effects of binding to CYP17. 
+d. inhibit the nuclear translocation of the androgen receptor. 
+e. decrease microtubule assembly. 
+Feedback 
+Rationale: 
+Abiraterone acetate is a specific, potent, and irreversible inhibitor of CYP17. CYP17 facilitates 
+the conversion of cholesterol to androstenedione and dehydroepiandrosterone (DHEA) made in 
+the adrenal glands and also inhibits the conversion of secondary androgens into testosterone 
+and dihydrotestosterone. CYP17 activity can be inhibited by both ketoconazole and 
+abiraterone acetate. Ketoconazole competitively inhibits CYP17. In contrast, once abiraterone 
+acetate binds to the CYP17 molecule, it is permanently disabled. Because abiraterone 
+effectively shuts down the effects of CYP17, it inhibits the synthesis of androgens by both the 
+testes and the adrenal. The completeness of this blockade will lead to loss of inhibitory 
+feedback on the pituitary gland, resulting in excess adrenal stimulation and a build-up in 
+steroid precursors that will be diverted into alternative pathways that will eventually result in an 
+increased production of aldosterone. The increase in mineralocorticoids leads to fluid retention 
+and hypokalemia. To prevent this complication, low-dose prednisone is administered to 
+enhance negative feedback on the pituitary system. Although steroids can help reduce 
+inflammation, bone pain, nausea, and anorexia in any cancer patient, steroids are not used for 
+this indication during treatment with abiraterone. Enzalutamide, not abiraterone, is involved in 
+the process of nuclear translocation of the androgen receptor as part of prostate cancer anti-
+tumor activity. Abiraterone is not involved in cellular microtubule assembly; this is the anti-
+tumor mechanism of docetaxel. 
+Correct answer: C. minimize side effects of binding to CYP17. 
+⸻ 
+64. Eight days after robotic radical prostatectomy, a 69-year-old man has mild abdominal pain 
+and nausea. Urethral catheter is draining, and serum lab studies are normal. CT cystogram is 
+shown. The next step is: 
+a. exchange urethral catheter. 
+b. SPT placement. 
+c. bilateral PCNT. 
+d. percutaneous drain placement. 
+e. surgical exploration and repair. 
+
+
+
+[[PAGE 24]]
+Feedback 
+Rationale: 
+The CT cystogram demonstrates that contrast is outside the bladder. The first step in treatment 
+is percutaneous drainage of the pelvic urine collection. Changing the urethral catheter is helpful 
+if the original catheter was not in the bladder, or if a larger catheter is needed to improve 
+bladder drainage in cases of hematuria with clots. Bilateral PCNT might be necessary if 
+continued urethral catheter drainage and percutaneous drain placement fail to improve the 
+clinical condition. Surgical exploration and repair may be utilized in the first few days after 
+prostatectomy with complete anastomotic disruption but not at the time of current 
+presentation. Changing to a SPT may be counterproductive for this likely anastomotic leak. 
+Correct answer: D. percutaneous drain placement. 
+⸻ 
+69. Four years after radical prostatectomy for Gleason 4+4=8 pT3bN1 adenocarcinoma, an 
+asymptomatic 78-year-old man on leuprolide has a PSA increase from undetectable to 2.1 ng/
+mL, and then 3.4 ng/mL eight weeks later. Testosterone is 20 ng/dL, and metastatic evaluation 
+is negative. The next step is: 
+a. apalutamide. 
+b. bicalutamide. 
+c. denosumab. 
+d. sipuleucel-T. 
+e. docetaxel. 
+Feedback 
+Rationale: 
+This patient has non-metastatic castration-resistant prostate cancer (CRPC), defined by a 
+confirmed rise in PSA, castrate levels of testosterone, and no radiographic evidence of 
+metastatic disease. Standard treatment for such a patient at high risk for developing metastatic 
+disease per AUA Guidelines is to offer apalutamide, enzalutamide, or darolutamide. 
+Apalutamide is a nonsteroidal anti-androgen that binds directly to the ligand-binding domain of 
+the androgen receptor (AR) and inhibits AR nuclear translocation, DNA binding, and 
+transcription. The efficacy of apalutamide among patients with non-metastatic CRPC was 
+demonstrated in the Phase 3 SPARTAN trial, in which the median metastases-free survival was 
+40.5 months with apalutamide versus 16.2 months in the placebo group (HR 0.28; 95% CI 
+0.23-0.35; p<0.001). As a result, the agent has been FDA approved for use in this setting. 
+Although first-generation anti-androgens, such as bicalutamide, have historically been used in 
+this setting, potential benefits appear modest, and no randomized trials have compared these 
+agents to observation in order to demonstrate a meaningful clinical benefit. In the absence of 
+definitive evidence regarding efficacy for bicalutamide, and given that treatment may entail side 
+effects, apalutamide would represent a better option. Importantly, the AUA Guidelines 
+specifically recommend against systemic chemotherapy (eg, docetaxel) or immunotherapy (eg, 
+sipuleucel-T) for patients with nonmetastatic CRPC outside of the context of a clinical trial due 
+to the concern regarding the risk of serious adverse events without high-quality evidence 
+supporting efficacy. Further, although denosumab has been shown in a prospective 
+
+
+
+[[PAGE 25]]
+randomized trial to increase bone-metastases-free survival versus placebo (by 4.2 months) for 
+patients with non-metastatic CRPC, no significant improvement in overall survival was noted, 
+and the agent has not received FDA approval in this setting. 
+Correct answer: A. apalutamide. 
+⸻ 
+87. A 74-year-old man with a low anterior resection for rectal cancer two years ago has 
+diarrhea and no urine output for three days. He had brachytherapy for prostate cancer ten 
+years ago. His physical exam is normal, and bladder scan reveals no urine in the bladder. His 
+serum creatinine is 0.9 ng/mL. Cystourethroscopy reveals a blind ending urethra. The next step 
+is: 
+a. CT scan with rectal contrast. 
+b. CT cystogram. 
+c. SPT. 
+d. bilateral PCNT. 
+e. diverting colostomy. 
+Feedback 
+Rationale: 
+This man likely has a rectourethral fistula. The diagnosis is usually made with a CT cystogram 
+often accompanied by a cystoscopy. In this case, however, cystoscopy was not possible due 
+to severe urethral stricture. As such, a CT cystogram will also not be possible given the fact 
+that this test relies on a catheter. A CT scan with rectal contrast is an alternative test to 
+diagnose the fistula and is the correct next step. Once a rectourethral fistula is diagnosed, 
+there are multiple ways of managing it. Bilateral PCNT or diverting colostomy could be 
+performed to divert the urinary or fecal streams, once the diagnosis is made and fistula repair is 
+being considered. SPT placement is challenging due to the bladder being decompressed and 
+not having urethral access. Moreover, it is unlikely to resolve the problem and has the added 
+problem of potentially becoming clogged from fecal material. 
+Correct answer: A. CT scan with rectal contrast. 
+⸻ 
+93. A 61-year-old man with a family history of prostate cancer has a PSA of 5.3 ng/mL and 
+normal DRE. MRI shows a 40 g prostate with a left-sided PIRADS 4 lesion. A systematic and 
+targeted 16-core biopsy shows five left-sided cores with Gleason 3+3=6 prostate cancer. The 
+next step is: 
+a. active surveillance. 
+b. HIFU hemiablation. 
+c. brachytherapy. 
+
+
+
+[[PAGE 26]]
+d. XRT. 
+e. radical prostatectomy. 
+Feedback 
+Rationale: 
+With a normal DRE, a PSA < 10 ng/mL, and Gleason 3+3=6 disease on biopsies, this man has 
+low-risk prostate cancer. According to the AUA guidelines, for patients with low-risk prostate 
+cancer, clinicians should recommend active surveillance as the preferred management option. 
+An isolated family history of prostate cancer, in the absence of a known germline mutation, 
+should not alter the management decision here. Radiation or surgery are reasonable options for 
+treatment of prostate cancer when indicated but should not be routinely recommended for men 
+with low-risk prostate cancer. The AUA guideline raises several important caveats regarding 
+HIFU and other ablation techniques. In addition to not being used in low-risk disease, in which 
+active surveillance is preferred, ablation should not be used in patients with high-risk disease 
+outside of a clinical trial. In intermediate-risk disease, ablation is not one of the preferred 
+options because of the lack of high-quality comparative data. In patients with favorable 
+intermediate-risk disease, clinicians should discuss active surveillance, radiation and surgery, 
+while in unfavorable intermediate and high-risk disease, patients should be counseled about 
+radiation with hormone therapy and surgery. In patients with intermediate-risk prostate cancer 
+who are considering partial or whole gland ablation, clinicians should inform patients that there 
+is insufficient data comparing those techniques to active surveillance, radiation and surgery. 
+Correct answer: A. active surveillance. 
+⸻ 
+94. A 59-year-old man with erectile dysfunction after radical prostatectomy has erections 
+lasting more than two hours with intracavernosal Trimix (prostaglandin E1 [PGE1]-papaverine-
+phentolamine) injections. Despite lowering the dose, he continues to experience prolonged 
+erections. The next step is: 
+a. change to intraurethral Trimix. 
+b. change to PGE1-papaverine. 
+c. change to PGE1-phentolamine. 
+d. change to papaverine-phentolamine. 
+e. placement of penile prosthesis. 
+Feedback 
+Rationale: 
+The current clinical scenario is commonly seen in practice among men who are performing 
+intracavernosal injection therapies postprostatectomy. In order to best troubleshoot 
+intracavernosal therapies, it is helpful to have a deeper understanding of the mechanisms of 
+each of the medications included in the most commonly used Trimix therapy. PGE1 increases 
+cyclic AMP and directly leads to smooth muscle relaxation in the penis. It is effective at directly 
+causing an erection but can lead to aching/burning in the penis or pelvic floor, and it loses its 
+efficacy more rapidly. Papaverine is a non-specific PDE inhibitor and serves to prolong the 
+
+
+
+[[PAGE 27]]
+erection through reducing the breakdown of cyclic GMP/AMP. Phentolamine is an alpha-
+adrenergic blocker and prevents detumescence which naturally occurs through adrenergic 
+pathways. In the current scenario, the elimination of phentolamine is most likely to reduce the 
+occurrence of prolonged erections which are unresponsive to adrenergic stimulations (eg, 
+ejaculation, ice, or pseudoephedrine). If this fails to adequately address the symptoms, the 
+next step would be to further modify the medications to a single-agent therapy (most often 
+PGE1 alone). Discontinuing intracavernosal injection therapies and proceeding with penile 
+prosthesis placement is not appropriate without first attempting to troubleshoot possible 
+alternative combinations. 
+Correct answer: B. change to PGE1-papaverine. 
+⸻ 
+104. A 67-year-old man with a PSA of 6.0 ng/mL is diagnosed with cT1c, Gleason 3+4=7 
+prostate cancer in 3/12 cores. He has a family history of prostate and pancreatic cancer. The 
+next step is: 
+a. ultrasensitive PSA. 
+b. 4Kscore®. 
+c. germline genetic testing. 
+d. ConfirmTMMDx. 
+e. PSMA PET scan. 
+Feedback 
+Rationale: 
+This patient has a family history of prostate cancer and pancreatic cancer. Table 4 of the AUA 
+Localized Prostate Cancer guidelines lists prostate cancer-related genes and associated 
+cancers, including pancreatic cancer. Based upon this, he should be offered germline genetic 
+testing. Ultrasensitive PSA will not add anything to his risk stratification so is incorrect. 
+4Kscore® is used in the pre-diagnostic setting to risk stratify men with an elevated PSA to 
+determine if biopsy is indicated. ConfirmTMMDx is a methylation assay performed on negative 
+prostate biopsy specimens to risk stratify patients with regard to the need for a repeat biopsy. 
+It is not used in patients who are already known to have prostate cancer. PSMA PET scan is 
+not indicated for staging in favorable intermediate risk prostate cancer. 
+Correct answer: C. germline genetic testing. 
+⸻ 
+117. Nine months after prostatectomy for Gleason 4+4=8 pT3aN0 prostate cancer with 
+negative margins, a 65-year-old man has a PSA of 0.33 ng/mL. Repeat PSA is 0.37 ng/mL and 
+PSMA PET scan is negative. The next step is: 
+a. continue PSA surveillance. 
+b. ADT with abiraterone. 
+
+
+
+[[PAGE 28]]
+c. XRT. 
+d. XRT with ADT. 
+e. XRT with ADT and abiraterone. 
+Feedback 
+Rationale: 
+The correct answer is salvage XRT with ADT. Salvage XRT is indicated in the setting of 
+biochemical recurrence (PSA > 0.2 ng/mL, confirmed on repeat blood draw) after 
+prostatectomy. A PSMA PET scan should be performed prior to salvage XRT to rule out distant 
+disease, the presence of which could alter management. However, the salvage XRT should be 
+started before the PSA reaches 0.5 ng/mL because outcomes are better when treatment is 
+started at a PSA < 0.5 ng/mL. Furthermore, withholding salvage XRT (eg, continued PSA 
+surveillance) in the setting of a negative PSMA PET scan is not recommended because the 
+sensitivity of PSMA PET may not be sufficient at low PSA levels to detect residual or recurrent 
+disease in the pelvis and one may miss the window of curability by waiting. The addition of at 
+least four to six months of ADT improves oncologic outcomes in men undergoing salvage XRT, 
+and thereby, should be added in this case. However, the benefits appear to be limited to those 
+with high-risk features, including Gleason score 4+4=8, positive margins, short interval 
+between prostatectomy and biochemical recurrence, and short PSA doubling time. In fact, 
+extending the duration of ADT to 18-24 months is an option for patients with high-risk features. 
+Concurrent use of novel hormonal therapies or chemotherapy with salvage XRT has not to date 
+been proven to be beneficial. ADT with abiraterone is not currently recommended for 
+management of men with non-metastatic biochemical recurrence. 
+Correct answer: D. XRT with ADT. 
+⸻ 
+118. A 72-year-old man with a history of salvage XRT for prostate cancer and subsequent TUR 
+of bladder neck contracture has suprapubic pain while ambulating. CT cystogram reveals a 
+urosymphyseal fistula with pubic osteomyelitis. The next step is: 
+a. chronic suppressive antibiotics. 
+b. catheter drainage. 
+c. bilateral PCNT placement. 
+d. primary urosymphyseal fistula repair with rectus flap. 
+e. radical cystectomy with urinary diversion. 
+Feedback 
+Rationale: 
+Urosymphyseal (eg, pubovesical) fistulae are nearly always associated with pubic bone 
+osteomyelitis. These anterior urinary fistulae between the bladder and pubis often present with 
+pain and/or fever. The most common risk factor identified in these uncommon fistulae is 
+radiotherapy for prostate cancer. The majority of patients had a history of endoscopic bladder 
+outlet operation in the past (eg, bladder neck incision, urethral dilation, TURP, PVP). 
+
+
+
+[[PAGE 29]]
+Conservative treatments like prolonged antibiotics, bladder drainage with catheter, and bilateral 
+PCNT diversion fail in 96% of cases of those with prior radiation and in 72% of those who are 
+radiation naïve. Attempts at primary repair and bladder preservation can be considered, but 
+these have lower success rates than cystectomy. Cystectomy with urinary diversion had 
+success in up to 86% of patients compared with bladder sparing fistula repairs with flaps 
+(14%) in those with prior radiation. 
+Correct answer: E. radical cystectomy with urinary diversion. 
+⸻ 
+123. A 68-year-old man with a PSA of 5.6 ng/mL has a prostate MRI scan showing an 
+estimated prostate volume of 43 mL and a PIRADS 3 lesion. Transrectal fusion biopsy shows 
+high-grade PIN in 1/12 systematic cores and the two targeted biopsy samples are negative. 
+The next step is: 
+a. resume PSA-based screening. 
+b. OncotypeDX®. 
+c. Decipher® prostate. 
+d. in-bore targeted biopsy. 
+e. transperineal biopsy. 
+Feedback 
+Rationale: 
+The correct answer is to resume PSA-based screening at normal intervals or sooner if risk 
+factors warrant. Repeat evaluation after identification of high-grade PIN in a single core seldom 
+yields clinically significant prostate cancer, so a conservative approach is best. Repeat biopsy, 
+regardless of approach, is not recommended. In-bore targeted biopsy would not be necessary 
+since the PIRADS 3 lesion has been sampled adequately. Transperineal biopsy and transrectal 
+biopsy have similar detection rates, so there is no reason to expect a different result with a 
+change in approach in this setting. While a prior negative biopsy is a mitigating factor for risk of 
+clinically significant prostate cancer on a subsequent biopsy, the PSA is high and he has a long 
+life expectancy, so cessation of screening would not be appropriate. Indeed, the AUA/SUO 
+guideline for early detection of prostate cancer recommends against cessation of screening 
+based solely on a negative biopsy. Decipher® prostate and OncotypeDX® are genomic tissue-
+based tests used for risk stratification in people with a diagnosis of prostate cancer, so they 
+would not be appropriate in this setting. Of note, there is some low-quality evidence that 
+multifocal high-grade PIN may be a risk factor for clinically significant prostate cancer, so one 
+may consider further evaluation, such as biomarkers, MRI scan (if not performed previously), or 
+repeat biopsy in that setting. 
+Correct answer: A. resume PSA-based screening. 
+145. A 59-year-old man on active surveillance for two years has a stable PSA of 5 ng/mL. MRI 
+of the prostate is shown. The next step is: 
+a. PSA in six months. 
+
+
+
+[[PAGE 30]]
+b. ExoDxTM test. 
+c. repeat prostate biopsy. 
+d. PSMA PET scan. 
+e. ConfirmTMMDx. 
+Feedback 
+Rationale: 
+The MRI images show a clear left posterior lesion on all three phases. The first image is the 
+dynamic contrast enhanced phase in which early contrast-enhancement is noted. The second 
+phase is a T2-weighted image showing signal dropout in the left posterior medial aspect. The 
+third image is the apparent diffusion coefficient (ADC) phase showing restricted diffusion in the 
+same area. Despite the fact that the patient has stable PSAs, this may represent an area that 
+was not previously biopsied. Per AUA guidelines, he should have a repeat biopsy. It is incorrect 
+to continue on active surveillance with a PSA in six months without repeating the biopsy first. A 
+PSMA PET is not indicated for low-risk disease on active surveillance. Neither ExoDxTM nor 
+ConfirmTMMDx are indicated in this situation as the patient has already been diagnosed with 
+prostate cancer. 
+Correct answer: C. repeat prostate biopsy.
